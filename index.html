@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AltHub - Top Free Alternatives to Paid Apps</title>
+    <meta name="description"
+        content="Discover premium, free, and open-source alternatives to expensive software for Windows and Android. No ads, no AI-generated fluff.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-follower"></div>
+
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div
+            style="position: absolute; width: 100%; height: 100%; background: radial-gradient(at 0% 0%, rgba(129, 140, 248, 0.15) 0px, transparent 50%), radial-gradient(at 100% 100%, rgba(16, 185, 129, 0.1) 0px, transparent 50%); filter: blur(100px); mix-blend-mode: color-dodge;">
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+            </svg>
+            <span>Alt<span>Hub</span></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Stop Paying. <br>Start Swapping.</h1>
+            <p>Curated collection of the world's best free and open-source alternatives to expensive Windows and Android
+                applications.</p>
+
+            <div class="search-container">
+                <div class="search-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </div>
+                <input type="text" id="appSearch" placeholder="Search for a paid app (e.g. Photoshop)...">
+            </div>
+
+            <div class="categories">
+                <button class="cat-btn active">All</button>
+                <button class="cat-btn">Design</button>
+                <button class="cat-btn">Video</button>
+                <button class="cat-btn">Productivity</button>
+                <button class="cat-btn">System</button>
+                <button class="cat-btn">Entertainment</button>
+                <button class="cat-btn">Engineering</button>
+                <button class="cat-btn">Audio</button>
+                <button class="cat-btn">Utility</button>
+            </div>
+        </section>
+
+        <div class="app-grid">
+            <!-- Apps will be injected here by JavaScript -->
+        </div>
+    </main>
+
+    <footer
+        style="text-align: center; padding: 4rem 2rem; color: var(--text-muted); font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 4rem;">
+        <p>&copy; 2026 AltHub. Curated by Humans, for Humans.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
